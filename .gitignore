@@ -6,3 +6,6 @@
 !/source/.gitkeep
 /etc/*
 !/etc/.gitkeep
+/.cursor
+/setup/WSL
+/setup/HyperV/logs/
